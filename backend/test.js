@@ -1,0 +1,11 @@
+require('dotenv').config();
+const express = require('express');
+const pool = require('./src/config/db');
+const authRoutes = require('./src/routes/auth.routes');
+const trainRoutes = require('./src/routes/train.routes');
+const bookingRoutes = require('./src/routes/booking.routes');
+const fareRoutes = require('./src/routes/fare.routes');
+const adminRoutes = require('./src/routes/admin.routes');
+const app = express();
+app.listen(5002, () => console.log('Express running on 5002'));
+process.on('exit', () => console.log('exiting'));
